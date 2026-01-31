@@ -1,0 +1,1273 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Lobster&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=National+Park:wght@200..800&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* font-family: "Epilogue", sans-serif;font-optical-sizing: auto;font-weight: <weight>;font-style: normal; */
+
+
+/* font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+font-style: normal;font-variation-settings:"wdth" 100; */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Lobster&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=National+Park:wght@200..800&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.a1{
+    height: 600px;
+    width: 1350px;
+}
+.a2{
+    text-align: center;
+    font-weight: 300;
+    margin-top: 40px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+.a2 span{
+    font-weight: bold;
+}
+.a3{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.a4{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.a5{
+    margin-bottom: 20px;
+    margin-left: 32px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a5 span{
+    margin-left: 35px;
+}
+.a6{
+    margin-left: 20px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a6 span{
+    margin-left: 95px;
+}
+.a8{
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    margin-left: 90px;
+    margin-top: 5px;
+    color: RGB(0, 149, 246);
+    border: 1.5px solid RGB(0, 149, 246);
+    border-radius: 50px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a8:hover{
+    background-color:RGB(0, 149, 246) ;
+    color: white;
+}
+.a9{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-top: -505px;
+}
+.a0{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.a11{
+    margin-bottom: 20px;
+    margin-left: 40px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a11 span{
+    margin-left: 25px;
+}
+.a12{
+    margin-left: 40px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a12 span{
+    margin-left: 20px;
+}
+.a14{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 900px;
+    margin-top: -505px;
+}
+.a15{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.a16{
+    margin-bottom: 20px;
+    margin-left: 25px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a16 span{
+    margin-left: 115px;
+}
+.a17{
+    margin-left: 40px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.a17 span{
+    margin-left: 20px;
+}
+.s1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 900px;
+    margin-top: 100px;
+}
+.s2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.s3{
+    margin-bottom: 20px;
+    margin-left: 75px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.s4{
+    margin-left: 15px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.s4 span{
+    margin-left: 130px;
+}
+.s6{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-top: -505px;
+}
+.s7{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.s8{
+    margin-bottom: 20px;
+    margin-left: 100px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.s9{
+    margin-left: 20px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.s9 span{
+    margin-left: 100px;
+}
+.d1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: -505px;
+}
+.d2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.d3{
+    margin-bottom: 20px;
+    margin-left: 75px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.d4{
+    margin-left: 40px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 45px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.f1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.f2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.f3{
+    margin-bottom: 20px;
+    margin-left: 32px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.f3 span{
+    margin-left: 100px;
+}
+.f4{
+    margin-left: 15px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.f4 span{
+    margin-left: 25px;
+}
+.f6{
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    margin-left: 90px;
+    margin-top: 5px;
+    color: green;
+    border: 1.5px solid green;
+    border-radius: 50px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.f6:hover{
+    color: white;
+    background-color:green;
+}
+.f7{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-top: -505px;
+}
+.f8{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.f9{
+    margin-bottom: 20px;
+    margin-left: 10px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.f0{
+    margin-left: 50px;
+    line-height: 25px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.f0 span{
+    margin-left: 30px;
+}
+.g1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 900px;
+    margin-top: -505px;
+}
+.g2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.g3{
+    margin-bottom: 20px;
+    margin-left: 32px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.g3 span{
+    margin-left: 90px;
+}
+.g4{
+    margin-left: 15px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.g4 span{
+    margin-left: 105px;
+}
+.g6{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 900px;
+    margin-top: 100px;
+}
+.g7{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.g8{
+    margin-bottom: 20px;
+    margin-left: 28px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.g9{
+    margin-left: 45px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 40px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.g9 span{
+    margin-left: 65px;
+}
+.h1{
+    height: 505px;
+    width: 375px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 490px;
+    margin-top: -505px;
+}
+.h2{
+    height: 250px;
+    width: 375px;
+    border-radius: 10px;
+}
+.h3{
+    margin-bottom: 20px;
+    margin-left: 15px;
+    padding-top: 20px;  
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.h4{
+    margin-left: 20px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 40px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.h4 span{
+    margin-left: 150px;
+}
+.h6{
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    margin-left: 110px;
+    margin-top: 5px;
+    color: green;
+    border: 1.5px solid green;
+    border-radius: 50px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.h6:hover{
+    color: white;
+    background-color:green;
+}
+.h7{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: -505px;
+}
+.h8{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.h9{
+    margin-bottom: 20px;
+    margin-left: 40px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.h0{
+    margin-left: 20px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 60px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j1{
+    height: 505px;
+    width: 385px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.j2{
+    height: 250px;
+    width: 385px;
+    border-radius: 10px;
+}
+.j3{
+    margin-bottom: 20px;
+    margin-left: 12px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j3 span{
+    margin-left: 100px;
+}
+.j4{
+    margin-left: 45px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j4 span{
+    margin-left: 45px;
+}
+.j6{
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    margin-left: 105px;
+    margin-top: 5px;
+    color: gold;
+    border: 1.5px solid gold;
+    border-radius: 50px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j6:hover{
+    color: white;
+    background-color:gold;
+}
+.j7{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 515px;
+    margin-top: -505px;
+}
+.j8{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.j9{
+    margin-bottom: 20px;
+    margin-left: 25px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j0{
+    margin-left: 25px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j0 span{
+    margin-left: 115px;
+}
+.j12{
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    margin-left: 90px;
+    margin-top: 5px;
+    color: gold;
+    border: 1.5px solid gold;
+    border-radius: 50px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.j12:hover{
+    color: white;
+    background-color:gold;
+}
+.k1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 915px;
+    margin-top: -505px;
+}
+.k2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.k3{
+    margin-bottom: 20px;
+    margin-left: 20px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.k4{
+    margin-left: 13px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.k4 span{
+    margin-left: 145px;
+}
+.k6{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.k7{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.k8{
+    margin-bottom: 20px;
+    margin-left: 65px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.k8 span{
+    margin-left: 50px;
+}
+.k9{
+    margin-left: 70px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.k9 span{
+    margin-left: 55px;
+}
+.k11{
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    margin-left: 90px;
+    margin-top: 5px;
+    color: RGB(23, 162, 184);
+    border: 1.5px solid RGB(23, 162, 184);
+    border-radius: 50px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.k11:hover{
+    color: white;
+    background-color:RGB(23, 162, 184);
+}
+.l1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-top: -505px;
+}
+.l2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.l3{
+    margin-bottom: 20px;
+    margin-left: 15px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.l4{
+    margin-left: 65px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 40px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.l4 span{
+    margin-left: 65px;
+}
+.l6{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 900px;
+    margin-top: -505px;
+}
+.l7{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.l8{
+    margin-bottom: 20px;
+    margin-left: 40px;
+    padding-top: 20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.l9{
+    margin-left: 65px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 40px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.l9 span{
+    margin-left: 32px;
+}
+.z1{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.z2{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.z3{
+    margin-bottom: 20px;
+    margin-left: 15px;
+    padding-top: 20px;
+    line-height: 25px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.z3 span{
+    margin-left: 115px;
+}
+.z4{
+    margin-left: 15px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.z4 span{
+    margin-left: 25px;
+}
+.z6{
+    height: 505px;
+    width: 360px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-top: -505px;
+}
+.z7{
+    height: 250px;
+    width: 360px;
+    border-radius: 10px;
+}
+.z8{
+    margin-bottom: 20px;
+    margin-left: 35px;
+    padding-top: 20px;
+    line-height: 25px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.z8 span{
+    margin-left: 40px;
+}
+.z9{
+    margin-left: 10px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.z9 span{
+    margin-left: 45px;
+}
+.x1{
+    height: 505px;
+    width: 385px;
+    box-shadow: 7px 7px 7px 7px lightgray;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 900px;
+    margin-top: -505px;
+}
+.x2{
+    height: 250px;
+    width: 385px;
+    border-radius: 10px;
+}
+.x3{
+    margin-bottom: 20px;
+    margin-left: 45px;
+    padding-top: 20px;
+    line-height: 25px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.x3 span{
+    margin-left: 35px;
+}
+.x4{
+    margin-left: 15px;
+    line-height: 25px;
+    font-weight: 400;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100; 
+}
+.x4 span{
+    margin-left: 45px;
+}
+.ca9{
+    background-color: RGB(51, 51, 51);
+    height: 405px;
+    margin-top: 100px;
+    width: 1350px;
+}
+.ha1{
+    height: 100px;
+    width: 100px;
+    margin-left: 125px;
+    margin-top: 40px;
+}
+.ha2{
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    margin-left: 35px;
+    line-height: 25px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+.ha3{
+    margin-left: 40px;
+}
+.ha4{
+    margin-left: 10px;
+}
+.ha5{
+    margin-left: 5px;
+}
+.ca0{
+    height: 40px;
+    width: 40px;
+    /* background-color: white; */
+    border-radius: 50%;
+    margin-left: 100px;
+    border: 1px solid black;
+    margin-top: -10px;
+}
+.ha6{
+    font-size: 27px;
+    position: relative;
+    top: 7px;
+    color: white;
+    margin-left: 12px;
+}
+.v1{
+    height: 40px;
+    width: 40px;
+    /* background-color: white; */
+    border-radius: 50%;
+    margin-left: 200px;
+    border: 1px solid black;
+    margin-top: -43px;
+}
+.ha7{
+    font-size: 27px;
+    position: relative;
+    top: 5px;
+    color: white;
+    margin-left: 9px;
+}
+.hr{
+    color: lightgray;
+}
+.ha8{
+    color: blue ;
+    font-size: 18px;
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+li{
+    margin-top:-10px;
+    color: white;
+    margin-left: -20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+.ha9{    
+    text-decoration: none;
+    color: white;
+}
+.ha0{
+    text-decoration: none;
+    color: white;
+}
+.ja1{
+    text-decoration: none;
+    color: white;
+}
+.ja2{
+    text-decoration: none;
+    color: white;
+}
+.ja3{
+    text-decoration: none;
+    color: white;
+}
+.ja4{
+    text-decoration: none;
+    color: white;
+}
+.v2{
+    margin-left: 380px;
+    margin-top: -300px;
+}
+li:hover{
+    color: green;
+}
+.ha9:hover{
+    color: green;
+}
+.ha0:hover{
+    color: green;
+}
+.ja1:hover{
+    color: green;
+}
+.ja2:hover{
+    color: green;
+}
+.ja3:hover{
+    color: green;
+}
+.ja4:hover{
+    color: green;
+}
+.ja5{
+    color: blue ;
+    font-size: 18px;
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+li{
+    margin-top:-10px;
+    color: white;
+    margin-left: -20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+.ja6{
+    text-decoration: none;
+    color: white;
+    line-height: 25px;
+}
+.ja7{
+    text-decoration: none;
+    color: white;
+}
+.ja8{
+    text-decoration: none;
+    color: white;
+    line-height: 25px;
+}
+.v3{
+    margin-left: 650px;
+    margin-top: -200px;
+}
+li:hover{
+    color: green;
+}
+.ja7:hover{
+    color: green;
+}
+.ja8:hover{
+    color: green;
+}
+.ja6:hover{
+    color: green;
+}
+.ja9{
+    font-weight: bold;
+    color: aqua;
+}
+.ja0{
+    color: blue ;
+    font-size: 18px;
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+li{
+    margin-top:-10px;
+    color: white;
+    margin-left: -20px;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+.ka1{
+    text-decoration: none;
+    color: white;
+    line-height: 25px;
+}
+.ka2{
+    text-decoration: none;
+    color: white;
+}
+.ka3{
+    text-decoration: none;
+    color: white;
+    line-height: 25px;
+}
+.v4{
+    margin-left: 1000px;
+    margin-top: -245px;
+}
+li:hover{
+    color: green;
+}
+.ka1:hover{
+    color: green;
+}
+.ka2:hover{
+    color: green;
+}
+.ka3:hover{
+    color: green;
+}
+.ka4{
+    margin-left: 550px;
+    margin-top: 70px;
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+.ka5{
+    color: white;
+    text-decoration: none
+}
+.ka5:hover{
+    color: blue;
+    text-decoration: underline;
+}
+.ka6{
+    margin-left: 445px;
+    margin-top: 10px;
+    font-weight: 300;
+    color: white;
+    font-family: "Roboto", sans-serif;font-optical-sizing: auto;font-weight: <weight>;
+    font-style: normal;font-variation-settings:"wdth" 100;
+}
+@media only screen and (max-width: 478px) {
+    /* Reset container widths */
+    .a1 {
+        width: 100%;
+        height: auto;
+    }
+    
+    /* Center align all text */
+    .a2, .a5, .a6, .a11, .a12, .a16, .a17, 
+    .s3, .s4, .s8, .s9, .d3, .d4, .f3, .f4,
+    .g3, .g4, .g8, .g9, .h3, .h4, .j3, .j4,
+    .k3, .k4, .k8, .k9, .l3, .l4, .l8, .l9,
+    .z3, .z4, .z8, .z9, .x3, .x4 {
+        text-align: center;
+        margin-left: 0 !important;
+        padding: 10px !important;
+    }
+    
+    /* Card container adjustments */
+    .a3, .a9, .a14, .s1, .s6, .d1, .f1, .f7,
+    .g1, .g6, .h1, .h7, .j1, .j7, .k1, .k6,
+    .l1, .l6, .z1, .z6, .x1 {
+        width: 90%;
+        margin: 25px auto !important;
+        height: auto;
+    }
+    
+    /* Remove negative margins */
+    [style*="margin-top: -"] {
+        margin-top: 25px !important;
+    }
+    
+    /* Image adjustments */
+    .a4, .a0, .a15, .s2, .s7, .d2, .f2, .f8,
+    .g2, .g7, .h2, .h8, .j2, .j8, .k2, .k7,
+    .l2, .l7, .z2, .z7, .x2 {
+        width: 100%;
+        height: auto;
+    }
+    
+    /* Button adjustments */
+    .a8, .f6, .h6, .j6, .j12, .k11 {
+        width: 80%;
+        margin: 15px auto !important;
+        display: block;
+    }
+    
+    /* Remove span margins */
+    [class*=" span"], [class^="span"] {
+        margin-left: 0 !important;
+    }
+    
+    /* Footer adjustments */
+    .ca9 {
+        height: auto;
+        padding: 30px 0;
+        width: 100%;
+    }
+    
+    .ha1, .ca0, .v1 {
+        margin: 15px auto;
+        display: block;
+    }
+    
+    .ha2, .ha8, .ja5, .ja0, .ka4, .ka6 {
+        text-align: center;
+        margin-left: 0 !important;
+    }
+    
+    /* Stack footer columns */
+    .v2, .v3, .v4 {
+        width: 90%;
+        margin: 25px auto !important;
+    }
+    
+    /* Adjust font sizes */
+    h2, h3 {
+        font-size: 1.5rem;
+    }
+    
+    p, li, .a6, .a12, .a17, .s4, .s9, .d4, .f4,
+    .g4, .g9, .h4, .j4, .k4, .k9, .l4, .l9,
+    .z4, .z9, .x4 {
+        font-size: 16px;
+    }
+    
+    /* Line height adjustments */
+    [class*="line-height"] {
+        line-height: 1.5;
+    }
+}
+@media only screen and (max-width: 678px) {
+    /* Main container adjustments */
+    .a1 {
+        width: 100%;
+        height: auto;
+    }
+    
+    /* Center all headings and text */
+    .a2, .a5, .a6, .a11, .a12, .a16, .a17,
+    .s3, .s4, .s8, .s9, .d3, .d4, .f3, .f4,
+    .g3, .g4, .g8, .g9, .h3, .h4, .j3, .j4,
+    .k3, .k4, .k8, .k9, .l3, .l4, .l8, .l9,
+    .z3, .z4, .z8, .z9, .x3, .x4 {
+        text-align: center;
+        margin-left: 0 !important;
+        padding: 10px 15px !important;
+    }
+    
+    /* Remove all span margins */
+    [class*=" span"], [class^="span"] {
+        margin-left: 0 !important;
+    }
+    
+    /* Card container adjustments */
+    .a3, .a9, .a14, .s1, .s6, .d1, .f1, .f7,
+    .g1, .g6, .h1, .h7, .j1, .j7, .k1, .k6,
+    .l1, .l6, .z1, .z6, .x1 {
+        width: 80%;
+        margin: 30px auto !important;
+        height: auto;
+    }
+    
+    /* Remove negative margins */
+    [style*="margin-top: -"] {
+        margin-top: 30px !important;
+    }
+    
+    /* Image adjustments */
+    .a4, .a0, .a15, .s2, .s7, .d2, .f2, .f8,
+    .g2, .g7, .h2, .h8, .j2, .j8, .k2, .k7,
+    .l2, .l7, .z2, .z7, .x2 {
+        width: 100%;
+        height: auto;
+        border-radius: 10px 10px 0 0;
+    }
+    
+    /* Button adjustments */
+    .a8, .f6, .h6, .j6, .j12, .k11 {
+        width: 70%;
+        margin: 20px auto !important;
+        display: block;
+        padding: 10px;
+    }
+    
+    /* Footer adjustments */
+    .ca9 {
+        height: auto;
+        padding: 40px 0;
+        width: 100%;
+    }
+    
+    .ha1, .ca0, .v1 {
+        margin: 20px auto;
+        display: block;
+    }
+    
+    .ha2, .ha8, .ja5, .ja0 {
+        text-align: center;
+        margin-left: 0 !important;
+    }
+    
+    /* Stack footer columns */
+    .v2, .v3, .v4 {
+        width: 80%;
+        margin: 30px auto !important;
+        float: none;
+    }
+    
+    /* Adjust font sizes */
+    .a2 {
+        font-size: 1.8rem;
+    }
+    
+    h3 {
+        font-size: 1.4rem;
+    }
+    
+    p, li, .a6, .a12, .a17, .s4, .s9, .d4, .f4,
+    .g4, .g9, .h4, .j4, .k4, .k9, .l4, .l9,
+    .z4, .z9, .x4 {
+        font-size: 16px;
+    }
+    
+    /* Footer text adjustments */
+    .ka4, .ka6 {
+        margin-left: 0 !important;
+        text-align: center;
+    }
+    
+    /* Card content padding */
+    [class*="a"], [class*="s"], [class*="d"],
+    [class*="f"], [class*="g"], [class*="h"],
+    [class*="j"], [class*="k"], [class*="l"],
+    [class*="z"], [class*="x"] {
+        padding: 15px;
+    }
+}
